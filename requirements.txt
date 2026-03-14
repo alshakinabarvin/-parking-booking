@@ -1,0 +1,8 @@
+Flask==3.0.0
+flask-cors==4.0.0
+openpyxl==3.1.2
+numpy==1.26.4
+opencv-python==4.9.0.80
+# CNN training (optional - needed for train.py only)
+# tensorflow==2.15.0
+# matplotlib==3.8.0
